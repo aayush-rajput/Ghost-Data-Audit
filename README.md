@@ -1,5 +1,6 @@
 # Ghost Data Still Exists — deletion audit agent
 
+
 Deterministic evidence-reconstruction pipeline (no LLM calls in the final run). Python 3.10+, standard library only;
 `tesseract` and `pdftotext` are used for screenshots/PDFs (cached under `code/.ocr_cache`).
 
