@@ -11,6 +11,7 @@ python3 code/evaluation/main.py -v          # score output_sample.csv against da
 python3 code/evaluation/custom_cases.py     # 7 additional hand-written evaluation cases
 ```
 
+
 ## Approach (code/ghost)
 1. `extract.py` normalizes every evidence file (SQL snapshots executed with sqlite, JSON bundles/exports,
    four log dialects, text handover, plus OCR/PDF in `ocr.py`) into *observations*: resource, type, state,
